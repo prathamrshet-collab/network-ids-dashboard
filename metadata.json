@@ -1,0 +1,6 @@
+{
+  "name": "Network IDS Dashboard",
+  "description": "A full-scale Network Intrusion Detection System (IDS) simulator and visual console. It features real-time packet generation, customizable attack vector profiles (DDoS, SQL Injection, Brute Force), live analytics charts, adjustable alert rules, and Gemini-based threat diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
